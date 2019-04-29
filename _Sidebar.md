@@ -3,7 +3,7 @@
 * **[Мәтінмәндік мәзір](https://github.com/DssRetail/dss-retail-kz/wiki/%D0%9C%D3%99%D1%82%D1%96%D0%BD%D0%BC%D3%99%D0%BD%D0%B4%D1%96%D0%BA-%D0%BC%D3%99%D0%B7%D1%96%D1%80)**
 * **[[Сату]]**
     * [Корзина](https://github.com/DssRetail/dss-retail-kz/wiki/%D0%A1%D0%B5%D0%B1%D0%B5%D1%82)
-    * [[Новый товар]]
+    * [[Жаңа тауар]]
     * [[Оплата товара]]
 * **[[Приход]]**
     * [[Корзина]]
